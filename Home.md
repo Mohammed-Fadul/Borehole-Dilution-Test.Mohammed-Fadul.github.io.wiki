@@ -79,7 +79,7 @@ Through this program, we want
 
 The structure of the code is as follows:
 
-![alt text](flowchart(new).jpg)
+
 
 ### Software Requirements
 
@@ -115,14 +115,14 @@ velocity average. The code is based on custom classes and functions that are def
 calculations needed for the calculation of Darcy´s velocity.
 
 * `sensor_data_file.py` that contains the DataSheet, Calibration and SensorPairData classes to read the data from the 
-* sensors.
+sensors.
 
 * `plotSensors2.py` that contains the functions for the plots calculation: sensors plot, time concentration plot and 
-* velocity plot.
+velocity plot.
 
 The relation among the classes and functions are according to the following diagram:
 
-## diagram photo here
+![alt text](flowchart(new).jpg)
 
 ### LOGGING FUNCTIONS
 ```{admonition} Challenge
@@ -200,10 +200,21 @@ The `plotSensors2.py`provides us the generation of plots - based on the matplot 
 the given data. They are:
 * `sensors_plot`: generates the plot of Fluorescence vs Concentration for each sensor.
 
+![alt text](SensorsPlot.png)
+
+**Fig 4*: Sensors Plot*
+
 * `time_concentration_plot`: generates the plot of the Time vs Fluorescence for each sensor. 
-## PLOT PICTURE 
+
+![alt text](TimevsConcentration.png)
+
+**Fig 5*: Time vs Fluorescence Plot*
+
 * `velocity_plot`: generates the plot of the Darcy´s Velocity vs Time vs Fluorescence concentration for each sensor. 
-## PLOT PICTURE 
+
+![alt text](VelocityvsConcentration.png)
+
+**Fig 6*: Darcy´s Velocity vs Time vs Fluorescence Plot*
 
 The `plotSensors2.py` inherits the `plot_saver.py` which contains the function `save_plot` that allows the plot to be 
 correctly saved in the -named given - folder. It also returns logging information in case of exceptions. 
@@ -242,4 +253,4 @@ Darcy´s velocity result;
 | 4  | 25   | 51          | 52,11         | -2,84    | 0,008     |
 | ...| ...  | ...         | ...           | ...      |   ...     |
 
-7. Last, the plots are executed when calling the functions `velocity_plot`, `time_concentration_plot` and `sensors_plot` with the corrected parameters.
+6. Last, the plots are executed when calling the functions `velocity_plot`, `time_concentration_plot` and `sensors_plot` with the corrected parameters.
