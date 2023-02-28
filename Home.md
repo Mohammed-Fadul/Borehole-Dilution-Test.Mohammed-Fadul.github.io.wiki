@@ -7,7 +7,11 @@ git clone https://github.com/Mohammed-Fadul/Borehole-Dilution-Test.git
 ```
 
 ## Theoretical Background
-The borehole dilution test or point dilution test is a single-well technique for estimating horizontal flow velocity in the aquifer surrounding a well. The test is conducted by introducing a tracer into a well section and monitoring its decreasing concentration over time. A tracer is instantaneously injected into a borehole and is perfectly mixed within the borehole for the duration of testing in order to fulfil the ideal mixing condition. The mixing intensity should be adjusted to limit any turbulence it might induce to the well tube area and should not affect flow in the surrounding aquifer. The dilution of the tracer in the well due to the inflow of fresh water and the outflow of tracer-laced water from the well is then measured over time.
+The borehole dilution test, or point dilution test, is a single-well test for calculating Darcy velocity in aquifers. A tracer is introduced into a well section and its change in concentration is recorded over time. To achieve the proper mixing conditions, a tracer is introduced into a borehole and mixed there during the testing process. Over time, the dilution of the tracer caused by the entry of fresh water and the outflow of water mixed with tracer from the well is monitored.[1][2][3]
+
+The traditional method of calculating the Darcy´s velocity as a function of dilution rate is that decreasing concentration of tracer is proportional to both, the apparent velocity in the test section and The Darcy velocity.[1][2][3]
+
+Assuming that factors related to insufficient mixing (density effects, vertical flow, etc.) can be neglected, the Darcy velocity vf follows the relationship of:
 
 ![alt text](https://github.com/Mohammed-Fadul/media/blob/1f13edbffc3d495676f5e8564559efb2529ebdd6/PrincipleBehindBDT.jpg)
 
@@ -272,4 +276,11 @@ Listed below are the major errors that you might run into:
 3. Other errors (while the code is able to run); details can be found in the log file
 4. to make sure that your results are valid please check the generated curves and compare them with the samples provided in this README documentation or any previous tests that you trust.
 5. BaseFileERROR: if file does not exist or exists in a different name. Check the names of column and file names for spelling.
+
+References
+
+L. Piccinini, P. Fabbri & M. Pola. (2016). Point dilution tests to calculate groundwater velocity: an example in a porous aquifer in northeast Italy, Hydrological Sciences Journal, 1-2
+Radulović, M.M., Poleksić, S. & Blagojević, M. A modified point dilution test for the assessment of groundwater flux in karst aquifers. Environ Earth Sci 78, 473 (2019). https://doi.org/10.1007/s12665-019-8489-4
+Zhang, Y., Wang, H., Zhang, X., Dong, H. (2020). Groundwater velocity determination by single-borehole dilution test, IOP Conference Series Earth and Environmental Science 525(1):012175, 1
+Lecture notes, Field Course Hydrogeology
 
