@@ -7,11 +7,8 @@ git clone https://github.com/Mohammed-Fadul/Borehole-Dilution-Test.git
 ```
 
 ## Theoretical Background
-The borehole dilution test, or point dilution test, is a single-well test for calculating Darcy velocity in aquifers. A tracer is introduced into a well section and its change in concentration is recorded over time. To achieve the proper mixing conditions, a tracer is introduced into a borehole and mixed there during the testing process. Over time, the dilution of the tracer caused by the entry of fresh water and the outflow of water mixed with tracer from the well is monitored.[1][2][3]
+The borehole dilution test, or point dilution test, is a single-well test for calculating Darcy velocity in aquifers. A tracer is introduced into a well section and its change in concentration is recorded over time. To achieve the proper mixing conditions, a tracer is introduced into a borehole and mixed there during the testing process. Over time, the dilution of the tracer caused by the entry of fresh water and the outflow of water mixed with tracer from the well is monitored. The traditional method of calculating the Darcy´s velocity as a function of dilution rate is that decreasing concentration of tracer is proportional to both, the apparent velocity in the test section and The Darcy velocity.[1][2][3]
 
-The traditional method of calculating the Darcy´s velocity as a function of dilution rate is that decreasing concentration of tracer is proportional to both, the apparent velocity in the test section and The Darcy velocity.[1][2][3]
-
-Assuming that factors related to insufficient mixing (density effects, vertical flow, etc.) can be neglected, the Darcy velocity vf follows the relationship of:
 
 ![alt text](https://github.com/Mohammed-Fadul/media/blob/1f13edbffc3d495676f5e8564559efb2529ebdd6/PrincipleBehindBDT.jpg)
 
@@ -24,7 +21,7 @@ aquifer.
 
 The dilution rate of the tracer solution, which is assumed to be homogeneously distributed in
 borehole volume V, can be described by a simple differential equation derived from a 0-dimensional
-balance in an ideal mixing reactor:
+balance in an ideal mixing reactor:[4]
 
 $$ {V' \over V}({c \over c_{0}}) = {dc \over dt} $$
 
@@ -42,10 +39,7 @@ or
 $$ {v_{app}} = -{V \over F.t} ln({-v_{app}.F.t \over V}) $$
 
 
-Horizontal flow patterns in an aquifer are distorted by boreholes due to the well screen effect. This
-effect is caused by convergence of the flow field due to contrasts in hydraulic conductivity between
-the aquifer and the inside of the well (Figure 7.2). A dimensionless correction factor $\alpha$ can be used
-to account for this distortion:
+Alpha is a dimensionless factor that corrects the horizontal flow patterns created in the aquifer by boreholes due to the well screen effect. The well screen effect is caused by convergence of flow field because of differences in hydraulic conductivity between the aquifer and the well.[4]
 
 $$\alpha = Q_{b}/Q{f}$$
 
