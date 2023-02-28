@@ -17,18 +17,18 @@ The borehole dilution test, or point dilution test, is a single-well test for ca
 Traditionally, the horizontal Darcy velocity is calculated as a function of the rate
 of dilution and is based on the simple assumption that the decreasing tracer concentration is
 proportional both to the apparent velocity into the test section and to the Darcy velocity in the
-aquifer.
+aquifer.[1]
 
 The dilution rate of the tracer solution, which is assumed to be homogeneously distributed in
 borehole volume V, can be described by a simple differential equation derived from a 0-dimensional
-balance in an ideal mixing reactor:[4]
+balance in an ideal mixing reactor:[1][4]
 
 $$ {V' \over V}({c \over c_{0}}) = {dc \over dt} $$
 
 with flux through the reactor $V' = {v_{app}}·F$, where vapp is the apparent dilution velocity (i.e., specific
 flux) in the borehole due to groundwater-flow (m/s) and F is the area perpendicular to the direction
 of undisturbed flow (m<sup>2</sup>); volume in which dilution takes place V [m3]; time t [s]; and actual and
-initial concentrations c and co (kg/m<sup>3</sup>).
+initial concentrations c and co (kg/m<sup>3</sup>).[1]
 Separating variables and applying an initial condition (instantaneous tracer injection) leads to the
 following analytical solution of the differential equation:
 
@@ -39,7 +39,7 @@ or
 $$ {v_{app}} = -{V \over F.t} ln({-v_{app}.F.t \over V}) $$
 
 
-Alpha is a dimensionless factor that corrects the horizontal flow patterns created in the aquifer by boreholes due to the well screen effect. The well screen effect is caused by convergence of flow field because of differences in hydraulic conductivity between the aquifer and the well.[4]
+Alpha is a dimensionless factor that corrects the horizontal flow patterns created in the aquifer by boreholes due to the well screen effect. The well screen effect is caused by convergence of flow field because of differences in hydraulic conductivity between the aquifer and the well.[1][4]
 
 $$\alpha = Q_{b}/Q{f}$$
 
@@ -273,8 +273,8 @@ Listed below are the major errors that you might run into:
 
 References
 
-L. Piccinini, P. Fabbri & M. Pola. (2016). Point dilution tests to calculate groundwater velocity: an example in a porous aquifer in northeast Italy, Hydrological Sciences Journal, 1-2
-Radulović, M.M., Poleksić, S. & Blagojević, M. A modified point dilution test for the assessment of groundwater flux in karst aquifers. Environ Earth Sci 78, 473 (2019). https://doi.org/10.1007/s12665-019-8489-4
-Zhang, Y., Wang, H., Zhang, X., Dong, H. (2020). Groundwater velocity determination by single-borehole dilution test, IOP Conference Series Earth and Environmental Science 525(1):012175, 1
-Lecture notes, Field Course Hydrogeology
+1. L. Piccinini, P. Fabbri & M. Pola. (2016). Point dilution tests to calculate groundwater velocity: an example in a porous aquifer in northeast Italy, Hydrological Sciences Journal, 1-2
+2. Radulović, M.M., Poleksić, S. & Blagojević, M. A modified point dilution test for the assessment of groundwater flux in karst aquifers. Environ Earth Sci 78, 473 (2019). https://doi.org/10.1007/s12665-019-8489-4
+3. Zhang, Y., Wang, H., Zhang, X., Dong, H. (2020). Groundwater velocity determination by single-borehole dilution test, IOP Conference Series Earth and Environmental Science 525(1):012175, 1
+4. Lecture notes, Field Course Hydrogeology
 
